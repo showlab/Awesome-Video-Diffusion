@@ -1214,6 +1214,11 @@ A curated list of recent diffusion models for video generation, editing, restora
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2203.09481)
 
 ### Efficient Video Generation
++ [On-Policy Codec Distillation for Efficient All-in-One Video Generation](https://arxiv.org/abs/2611.31184) (Nov., 2026)   
+  [![Star](https://img.shields.io/github/stars/Kiteretsu77/CodecOPSD.svg?style=social&label=Star)](https://github.com/Kiteretsu77/CodecOPSD)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.31184)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://kiteretsu77.github.io/CodecOPSD_website/)
+
 + [CachedSearch: Training-Free Cached Exploration for Test-Time Search in Video Diffusion](https://arxiv.org/abs/2607.23159) (Jul., 2026)   
   [![Star](https://img.shields.io/github/stars/shreshthsaini/CachedSearch.svg?style=social&label=Star)](https://github.com/shreshthsaini/CachedSearch)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2607.23159)
@@ -1272,6 +1277,11 @@ A curated list of recent diffusion models for video generation, editing, restora
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2410.02367)
 
 ### Controllable Video Generation
+
++ [On-Policy Codec Distillation for Efficient All-in-One Video Generation](https://arxiv.org/abs/2611.31184) (Nov., 2026)
+  [![Star](https://img.shields.io/github/stars/Kiteretsu77/CodecOPSD.svg?style=social&label=Star)](https://github.com/Kiteretsu77/CodecOPSD)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.31184)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://kiteretsu77.github.io/CodecOPSD_website/)
 
 + [LIFT: Layout-In-Future Video Generation under Large Viewpoint Change via On-Policy Self-Distillation](https://arxiv.org/abs/2609.38146) (Sep., 2026)
   [![Star](https://img.shields.io/github/stars/jsxzs/LIFT.svg?style=social&label=Star)](https://github.com/jsxzs/LIFT)
