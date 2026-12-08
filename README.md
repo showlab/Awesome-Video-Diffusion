@@ -302,6 +302,8 @@ A curated list of recent diffusion models for video generation, editing, restora
 + [Riffkit](https://riffkit.ai/)  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://riffkit.ai/)
   [![GitHub](https://img.shields.io/badge/GitHub-riffkit%2Fskill-181717?logo=github)](https://github.com/riffkit/skill)
+  [![GitHub](https://img.shields.io/badge/GitHub-riffkit%2Fai--video--edit--recipes-181717?logo=github)](https://github.com/riffkit/ai-video-edit-recipes)  
+  Edit recipes: changes made to existing AI-made video clips on Seedance 2.0 / 2.5, each with the clip and setting, what changed and what slipped, and a link to the full test.
 
 + [SEELE TV](https://seele.tv/)
   [![Website](https://img.shields.io/badge/Website-9cf)](https://seele.tv/)
