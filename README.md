@@ -314,9 +314,9 @@ A curated list of recent diffusion models for video generation, editing, restora
 + [pitchboom.io](https://pitchboom.io)  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://pitchboom.io)
 
-+ [Atlas Cloud](https://www.atlascloud.ai/)  
++ [Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_medium=link&utm_campaign=awesome-video-diffusion)  
   Unified API for video, image and LLM models (Seedance, Kling, Wan and more).  
-  [![Website](https://img.shields.io/badge/Website-9cf)](https://www.atlascloud.ai/)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://www.atlascloud.ai/?utm_source=github&utm_medium=link&utm_campaign=awesome-video-diffusion)
 
 ### Video Generation
 + [Helios: Real Real-Time Long Video Generation Model](https://arxiv.org/abs/2603.04379) (Mar., 2026)  
