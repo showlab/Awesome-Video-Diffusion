@@ -318,6 +318,10 @@ A curated list of recent diffusion models for video generation, editing, restora
   Unified API for video, image and LLM models (Seedance, Kling, Wan and more).  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://www.atlascloud.ai/)
 
++ [Magic Hour](https://magichour.ai/)  
+  Browser-based AI video, image, and audio creation and editing platform (image-to-video, video-to-video, lip sync, face swap) with a developer API and SDKs.  
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://magichour.ai/)
+
 ### Video Generation
 + [Helios: Real Real-Time Long Video Generation Model](https://arxiv.org/abs/2603.04379) (Mar., 2026)  
   [![Star](https://img.shields.io/github/stars/PKU-YuanGroup/Helios.svg?style=social&label=Star)](https://github.com/PKU-YuanGroup/Helios)
