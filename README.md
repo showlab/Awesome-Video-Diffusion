@@ -318,6 +318,11 @@ A curated list of recent diffusion models for video generation, editing, restora
   Unified API for video, image and LLM models (Seedance, Kling, Wan and more).  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://www.atlascloud.ai/)
 
++ [OpenClips](https://openclips.ai/skills/)  
+  Multi-model AI video, image, and ad creative platform with MIT open-source Agent Skills and hosted OAuth MCP server.  
+  [![Star](https://img.shields.io/github/stars/openclips/skills.svg?style=social&label=Star)](https://github.com/openclips/skills)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://openclips.ai/skills/)
+
 ### Video Generation
 + [Helios: Real Real-Time Long Video Generation Model](https://arxiv.org/abs/2603.04379) (Mar., 2026)  
   [![Star](https://img.shields.io/github/stars/PKU-YuanGroup/Helios.svg?style=social&label=Star)](https://github.com/PKU-YuanGroup/Helios)
