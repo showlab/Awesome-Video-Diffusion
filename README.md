@@ -296,6 +296,10 @@ A curated list of recent diffusion models for video generation, editing, restora
 + [Shortodella](https://shortodella.com/)  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://shortodella.com/)
 
++ [SpokesX](https://www.spokesx.com/)  
+  AI spokesperson and prompt-based marketing video workspace (Seedance, Veo, Nano Banana 2) with reusable AIGC actors and pre-publish review.  
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://www.spokesx.com/)
+
 + [Seedream AI Studio](https://seedream4.video/)  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://seedream4.video/)
 
