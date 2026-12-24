@@ -318,6 +318,10 @@ A curated list of recent diffusion models for video generation, editing, restora
   Unified API for video, image and LLM models (Seedance, Kling, Wan and more).  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://www.atlascloud.ai/)
 
++ [aivd.ai](https://aivd.ai/)  
+  Pay-per-clip multi-model AI video and image studio (Seedance 2.6, Veo 3.1, Kling 4.5, Wan) with a free no-login cost calculator and live per-second pricing benchmark.  
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://aivd.ai/)
+
 ### Video Generation
 + [Helios: Real Real-Time Long Video Generation Model](https://arxiv.org/abs/2603.04379) (Mar., 2026)  
   [![Star](https://img.shields.io/github/stars/PKU-YuanGroup/Helios.svg?style=social&label=Star)](https://github.com/PKU-YuanGroup/Helios)
