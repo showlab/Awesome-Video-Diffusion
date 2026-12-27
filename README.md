@@ -314,6 +314,8 @@ A curated list of recent diffusion models for video generation, editing, restora
 + [pitchboom.io](https://pitchboom.io)  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://pitchboom.io)
 
++ [ModelVid](https://modelvid.com) — Browser studio and asynchronous API for text-to-video generation with Wan 3.0 and HappyWan.
+
 + [Atlas Cloud](https://www.atlascloud.ai/)  
   Unified API for video, image and LLM models (Seedance, Kling, Wan and more).  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://www.atlascloud.ai/)
