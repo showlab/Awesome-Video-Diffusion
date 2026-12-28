@@ -318,6 +318,10 @@ A curated list of recent diffusion models for video generation, editing, restora
   Unified API for video, image and LLM models (Seedance, Kling, Wan and more).  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://www.atlascloud.ai/)
 
++ [MoveFrame](https://moveframe.app/)  
+  Web-based AI image-to-video and photo animation studio with browser-based rendering and free preview trials.  
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://moveframe.app/)
+
 ### Video Generation
 + [Helios: Real Real-Time Long Video Generation Model](https://arxiv.org/abs/2603.04379) (Mar., 2026)  
   [![Star](https://img.shields.io/github/stars/PKU-YuanGroup/Helios.svg?style=social&label=Star)](https://github.com/PKU-YuanGroup/Helios)
