@@ -318,6 +318,11 @@ A curated list of recent diffusion models for video generation, editing, restora
   Unified API for video, image and LLM models (Seedance, Kling, Wan and more).  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://www.atlascloud.ai/)
 
++ [SeedDance3](https://seeddance3.org/)  
+  Multi-model browser AI video workspace and open zero-reroll 480p/label-fidelity benchmark dataset (Seedance 2.6, Kling 4.5, PixVerse V7, Muse Video 2, HappyWan).  
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://seeddance3.org/)
+  [![GitHub](https://img.shields.io/badge/GitHub-ai--video--model--benchmarks-181717?logo=github)](https://github.com/xiaosanpao/ai-video-model-benchmarks)
+
 ### Video Generation
 + [Helios: Real Real-Time Long Video Generation Model](https://arxiv.org/abs/2603.04379) (Mar., 2026)  
   [![Star](https://img.shields.io/github/stars/PKU-YuanGroup/Helios.svg?style=social&label=Star)](https://github.com/PKU-YuanGroup/Helios)
