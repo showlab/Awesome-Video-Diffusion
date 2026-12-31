@@ -317,6 +317,9 @@ A curated list of recent diffusion models for video generation, editing, restora
 + [Atlas Cloud](https://www.atlascloud.ai/)  
   Unified API for video, image and LLM models (Seedance, Kling, Wan and more).  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://www.atlascloud.ai/)
++ [Twistavo](https://twistavo.com)  
+  AI video studio that replaces 1 to 4 people in a filmed clip and keeps the original sound; paid, one free image.  
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://twistavo.com)
 
 ### Video Generation
 + [Helios: Real Real-Time Long Video Generation Model](https://arxiv.org/abs/2603.04379) (Mar., 2026)  
