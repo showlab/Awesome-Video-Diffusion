@@ -314,8 +314,12 @@ A curated list of recent diffusion models for video generation, editing, restora
 + [pitchboom.io](https://pitchboom.io)  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://pitchboom.io)
 
-+ [Twistavo](https://twistavo.com) (AZERIA IT)  
-  AI video studio for character swap: replaces a person in a real video using 1 to 4 photos.
++ [Atlas Cloud](https://www.atlascloud.ai/)  
+  Unified API for video, image and LLM models (Seedance, Kling, Wan and more).  
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://www.atlascloud.ai/)
++ [Twistavo](https://twistavo.com)  
+  AI video studio that replaces 1 to 4 people in a filmed clip and keeps the original sound; paid, one free image.  
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://twistavo.com)
 
 ### Video Generation
 + [Helios: Real Real-Time Long Video Generation Model](https://arxiv.org/abs/2603.04379) (Mar., 2026)  
@@ -1217,6 +1221,11 @@ A curated list of recent diffusion models for video generation, editing, restora
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2203.09481)
 
 ### Efficient Video Generation
++ [On-Policy Codec Distillation for Efficient All-in-One Video Generation](https://arxiv.org/abs/2611.31184) (Nov., 2026)   
+  [![Star](https://img.shields.io/github/stars/Kiteretsu77/CodecOPSD.svg?style=social&label=Star)](https://github.com/Kiteretsu77/CodecOPSD)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.31184)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://kiteretsu77.github.io/CodecOPSD_website/)
+
 + [CachedSearch: Training-Free Cached Exploration for Test-Time Search in Video Diffusion](https://arxiv.org/abs/2607.23159) (Jul., 2026)   
   [![Star](https://img.shields.io/github/stars/shreshthsaini/CachedSearch.svg?style=social&label=Star)](https://github.com/shreshthsaini/CachedSearch)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2607.23159)
@@ -1275,6 +1284,11 @@ A curated list of recent diffusion models for video generation, editing, restora
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2410.02367)
 
 ### Controllable Video Generation
+
++ [On-Policy Codec Distillation for Efficient All-in-One Video Generation](https://arxiv.org/abs/2611.31184) (Nov., 2026)
+  [![Star](https://img.shields.io/github/stars/Kiteretsu77/CodecOPSD.svg?style=social&label=Star)](https://github.com/Kiteretsu77/CodecOPSD)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.31184)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://kiteretsu77.github.io/CodecOPSD_website/)
 
 + [LIFT: Layout-In-Future Video Generation under Large Viewpoint Change via On-Policy Self-Distillation](https://arxiv.org/abs/2609.38146) (Sep., 2026)
   [![Star](https://img.shields.io/github/stars/jsxzs/LIFT.svg?style=social&label=Star)](https://github.com/jsxzs/LIFT)
@@ -2010,6 +2024,11 @@ A curated list of recent diffusion models for video generation, editing, restora
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2408.00458)
 
 ### Long Video / Film Generation
+
++ [Disen-Forcing: Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion](https://arxiv.org/abs/2611.02822) (Nov., 2026 | NeurIPS 2026)  
+  [![Star](https://img.shields.io/github/stars/Dijkstra14/Disen-Forcing.svg?style=social&label=Star)](https://github.com/Dijkstra14/Disen-Forcing)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.02822)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://disen-forcing.github.io/)
 
 + [Honeycomb: Constant-Size Scene Memory Representation for Video World Models](https://arxiv.org/abs/2609.37690) (Sep., 2026)  
   [![Star](https://img.shields.io/github/stars/kaichen-z/HoneyComb.svg?style=social&label=Star)](https://github.com/kaichen-z/HoneyComb)
@@ -2911,6 +2930,11 @@ A curated list of recent diffusion models for video generation, editing, restora
 
 ### Video Enhancement and Restoration
 
++ [Motion-aware generative frame interpolation](https://link.springer.com/article/10.1007/s11432-025-4920-3) (SCIS 2026)
+  [![Star](https://img.shields.io/github/stars/MCG-NJU/MoG-VFI.svg?style=social&label=Star)](https://github.com/MCG-NJU/MoG-VFI)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2501.03699)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://mcg-nju.github.io/MoG_Web/)
+
 + [Enhance-A-Video: Better Generated Video for Free](https://arxiv.org/abs/2502.07508) (Feb., 2025)   
   [![Star](https://img.shields.io/github/stars/NUS-HPC-AI-Lab/Enhance-A-Video.svg?style=social&label=Star)](https://github.com/NUS-HPC-AI-Lab/Enhance-A-Video)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2502.07508)
@@ -3501,6 +3525,10 @@ A curated list of recent diffusion models for video generation, editing, restora
   [![Website](https://img.shields.io/badge/Website-9cf)](https://abolfazl-sh.github.io/Scene_co-pilot_site/)
 
 ### Open-World Model
+
++ [FlockWorld: Toward Population-Scale Multi-Agent Video World Models through Artificial Life Simulation](https://arxiv.org/abs/2610.34564) (NeurIPS 2026)  
+  [![Star](https://img.shields.io/github/stars/wangyz1999/flockworld.svg?style=social&label=Star)](https://github.com/wangyz1999/flockworld)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.34564)
 
 + [Inference-time Physics Alignment of Video Generative Models with Latent World Models](https://arxiv.org/abs/2601.10553) (Jan., 2026)  
   [![Star](https://img.shields.io/github/stars/facebookresearch/WMReward.svg?style=social&label=Star)](https://github.com/facebookresearch/WMReward)
