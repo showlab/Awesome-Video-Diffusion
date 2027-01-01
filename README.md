@@ -3709,3 +3709,5 @@ A curated list of recent diffusion models for video generation, editing, restora
   [![Website](https://img.shields.io/badge/Website-9cf)](https://showlab.github.io/Paper2Video/)
 
 - [AgentMarket](https://agentmarket.cloud) - B2A marketplace for AI agents. 189 APIs, 28M+ data.
+
+- [Substack PDF Downloader](https://neocortexai.in/substack-pdf-downloader) - Export Substack newsletters and archives to clean PDF and Markdown locally with zero server uploads.
