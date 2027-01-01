@@ -318,6 +318,11 @@ A curated list of recent diffusion models for video generation, editing, restora
   Unified API for video, image and LLM models (Seedance, Kling, Wan and more).  
   [![Website](https://img.shields.io/badge/Website-9cf)](https://www.atlascloud.ai/)
 
++ [AIMV](https://aimv.gg)  
+  Open catalog of 500 AI music videos (generative, code-rendered, and hybrid) with artist credits, models/tools used, and disclosed prompts/recipes.  
+  [![Star](https://img.shields.io/github/stars/aimvgg/awesome-ai-music-videos.svg?style=social&label=Star)](https://github.com/aimvgg/awesome-ai-music-videos)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://aimv.gg)
+
 ### Video Generation
 + [Helios: Real Real-Time Long Video Generation Model](https://arxiv.org/abs/2603.04379) (Mar., 2026)  
   [![Star](https://img.shields.io/github/stars/PKU-YuanGroup/Helios.svg?style=social&label=Star)](https://github.com/PKU-YuanGroup/Helios)
