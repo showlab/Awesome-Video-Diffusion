@@ -2022,6 +2022,11 @@ A curated list of recent diffusion models for video generation, editing, restora
 
 ### Long Video / Film Generation
 
++ [MovieRoll: A Systematic Framework for Rolling Out Long-Form Videos](https://arxiv.org/abs/2611.21339) (Nov., 2026)  
+  [![Star](https://img.shields.io/github/stars/Tencent-Hunyuan/MovieRoll.svg?style=social&label=Star)](https://github.com/Tencent-Hunyuan/MovieRoll)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.21339)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://tencent-hunyuan.github.io/MovieRoll/)
+
 + [Disen-Forcing: Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion](https://arxiv.org/abs/2611.02822) (Nov., 2026 | NeurIPS 2026)  
   [![Star](https://img.shields.io/github/stars/Dijkstra14/Disen-Forcing.svg?style=social&label=Star)](https://github.com/Dijkstra14/Disen-Forcing)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.02822)
